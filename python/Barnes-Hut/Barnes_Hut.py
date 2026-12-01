@@ -10,7 +10,7 @@
     # résultante des forces
 
 # Structure de l'arbre
-    # Coordonnées du somment principal
+    # Coordonnées du centre du cube
     # Longueur des côtés
     # Masse de l'espace
     # Centre de gravité
