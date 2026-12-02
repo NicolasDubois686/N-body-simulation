@@ -20,7 +20,7 @@
     # Créer un noeud vide dont le cube contient toutes les objets (avec une marge)
     # paramère :
         # l_objet : la liste des objets initialisés
-        # marge = 0.3 : marge sur les bords par rapport aux positions initiales des particules
+        # marge = 1e-2 : marge sur les bords par rapport aux positions initiales des particules
     # Extraction des positions des objets
     # Récupération du mini et du maxi selon toutes les directions
     # Calcul du centre 
@@ -61,16 +61,18 @@
     # Masse noeud = 0
     # Pour chaque fils du noeud :
         # appel récursif pour calculer le centre de masse et la masse du noeud fils
-        # Masse noeud += masse objet
+        # Masse noeud += masse fils
     # centre de masse = barycentre des centres de masse
      
 # Calcul des forces opérant sur un objet
-    # Si le noeud actuel est une feuille (et non celui dont on veut calculer la résultante)
-        # Ajouter la force à la résultante
-    # s : largeure du noeud analysé
-    # d : distance entre l'objet et le centre de gravité du noeud
-    # Sinon si s/d < theta
-        # Considérer ce noeud interne comme une feuille et ajouter directement la force calculée à partir du centre de masse et de la masse
-    # Sinon 
+    # Si le noeud continent une particule dont l'id n'est pas celle de l'objet étduié
+        # Si le noeud actuel est une feuille 
+            # Ajouter la force à la résultante
+            # return pour arrêter
+        # s : largeure du noeud analysé
+        # d : distance entre l'objet et le centre de gravité du noeud
+        # Si s/d < theta
+            # Considérer ce noeud interne comme une feuille et ajouter directement la force calculée à partir du centre de masse et de la masse
+            # return pour arrêter
         # Relancer l'algorithme récursivement sur chacun des 8 noeud fils
 
