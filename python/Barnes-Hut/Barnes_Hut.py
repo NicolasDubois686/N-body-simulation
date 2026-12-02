@@ -37,13 +37,20 @@
         # Créer un Node qui contient les caractéristiques de centre et de taille
         # Ajouter à la liste
 
+# test si la particule est dans le Node
+
 # Construction de l'arbre
     # Si le noeud X est vide
-        # Mettre l'objet dans ce noeud       
-    # Si le noeud X est externe
-        # Scinder le cube en 8 cubes égaux
-        # Créer les 8 nouveaux noeuds
-        # Ajouter les 2 objets dans le le bon noeud récursivement
+        # Mettre l'objet dans ce noeud   
+    # Sinon    
+        # Si le noeud X est externe
+            # Scinder le cube en 8 cubes égaux
+            # Créer les 8 nouveaux noeuds
+            # Ajouter les 2 objets dans le le bon noeud récursivement
+        # Si le noeud est interne 
+            # Pour chaque fils
+                # Si objet dans fils
+                    # Appel récursif de cette fonction dans ce nouveau noeud
   
 # Calculer les masses et les centres de masse par un algorithme de parcours en 
     # Parcours en profondeur post ordre
