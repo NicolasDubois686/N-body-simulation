@@ -27,6 +27,16 @@
     # Calcul de la longueur des côtés (en ajoutant la marge !)
     # return Node qui contient ces caractéristique   
 
+# Sub-division de l'espace
+    # paramètres :
+        # Node : un noeud à subdiviser
+    # Calcul de la nouvelle longueur du côté
+    # Liste qui contiendra les différents enfants stockés dans le Node donné en arg
+    # Répeter 8 fois
+        # Calcul d'un centre
+        # Créer un Node qui contient les caractéristiques de centre et de taille
+        # Ajouter à la liste
+
 # Construction de l'arbre
     # Si le noeud X est vide
         # Mettre l'objet dans ce noeud       
