@@ -15,6 +15,17 @@
     # Masse de l'espace
     # Centre de gravité
     # Division suivante
+    
+# initialisation de l'arbre : la racine
+    # Créer un noeud vide dont le cube contient toutes les objets (avec une marge)
+    # paramère :
+        # l_objet : la liste des objets initialisés
+        # marge = 0.3 : marge sur les bords par rapport aux positions initiales des particules
+    # Extraction des positions des objets
+    # Récupération du mini et du maxi selon toutes les directions
+    # Calcul du centre 
+    # Calcul de la longueur des côtés (en ajoutant la marge !)
+    # return Node qui contient ces caractéristique   
 
 # Construction de l'arbre
     # Si le noeud X est vide
