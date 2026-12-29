@@ -14,7 +14,8 @@
     # Longueur des côtés
     # Masse de l'espace
     # Centre de gravité
-    # Division suivante
+    # Particule (None si vide ou noeud interne)
+    # Enfant (None pour une feuille, liste de 8 noeuds sinon)
     
 # initialisation de l'arbre : la racine
     # Créer un noeud vide dont le cube contient toutes les objets (avec une marge)
